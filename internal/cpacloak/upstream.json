@@ -1,14 +1,14 @@
 {
   "repository": "router-for-me/CLIProxyAPI",
-  "tag": "v8.1.1",
-  "commit": "6eb8554f0ede597b2aa3e508ffb3f111d3c2b9e6",
+  "tag": "v8.1.31",
+  "commit": "4bcc50d0f164888104a1b64a79bb95dd3a459965",
   "sources": {
     "internal/runtime/executor/helps/cloak_obfuscate.go": "0a50d20802a5aeae1a17a117ce57fe1561ba14f670f9cf9153325850792f4e79",
-    "internal/runtime/executor/helps/cloak_obfuscate_test.go": "d582be181f579733588f2efc43d7dba1c109f89545a65b84257fd4d599af5d1a"
+    "internal/runtime/executor/helps/cloak_obfuscate_test.go": "4e905a7dac4cfebc6a95cf9b9e43f409c3688ab6f669b1e49e41c73fe8d124c7"
   },
   "rule_sha256": "ed6ca6d2ebec5184a65951ca14064865c47210f3144a86169998fbf78920adb8",
   "dependencies": {
-    "github.com/MoeForge/moego": "v0.1.0-alpha.5",
+    "github.com/MoeForge/moego": "v0.1.0-alpha.6",
     "github.com/sirupsen/logrus": "v1.9.3"
   }
 }

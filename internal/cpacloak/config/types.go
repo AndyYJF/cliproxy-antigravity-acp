@@ -1,4 +1,4 @@
-// Code generated from CPA v8.1.1; DO NOT EDIT.
+// Code generated from CPA v8.1.31; DO NOT EDIT.
 package config
 
 type SensitivePatternRule struct {
